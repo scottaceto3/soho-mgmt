@@ -59,7 +59,7 @@ for (const p of posts) {
 fs.writeFileSync(path.join(ROOT, 'public/blog/posts.json'), JSON.stringify(posts.map(({ slug, title, date, area, excerpt, listing }) => ({ slug, title, date, area, excerpt, listingId: listing?.id, address: listing?.address })), null, 1));
 
 // sitemap
-const urls = ['/', '/team/', '/blog/', ...posts.map(p => `/blog/${p.slug}/`)];
+const urls = ['/', '/team/', '/roi/', '/rental-analysis/', '/blog/', ...posts.map(p => `/blog/${p.slug}/`)];
 fs.writeFileSync(path.join(ROOT, 'public/sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(ROOT, 'public/robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`Built ${posts.length} post(s).`);
