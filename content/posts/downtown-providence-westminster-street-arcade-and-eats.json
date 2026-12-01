@@ -1,0 +1,93 @@
+{
+ "slug": "downtown-providence-westminster-street-arcade-and-eats",
+ "title": "Westminster Street, Providence: Arcade History, Coffee & Cocktails",
+ "date": "2026-12-01",
+ "metaDescription": "Explore Westminster Street in Providence, RI: a Walker's Paradise with a landmark 1828 arcade, weekday coffee, farm-to-table dinner and cocktails.",
+ "area": "Westminster Street, Providence, RI",
+ "excerpt": "Westminster Street puts a Walker's Paradise address within a short stroll of a National Historic Landmark arcade, a deli-cafe and cocktail bars.",
+ "intro": "Westminster Street runs through the heart of Providence, a few minutes on foot from the downtown core. Here is a quick look at what is close to the 700 block.",
+ "listing": {
+  "id": "ce765af0-a46f-4fc8-a25f-5cfd4266fdc6",
+  "address": "755 Westminster St, Unit #404, Providence, RI 02903",
+  "url": "https://smithoakre.appfolio.com/listings/detail/ce765af0-a46f-4fc8-a25f-5cfd4266fdc6"
+ },
+ "images": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Providence%2C_Rhode_Island_%282745403987%29.jpg/1280px-Providence%2C_Rhode_Island_%282745403987%29.jpg",
+   "alt": "View of the Providence, Rhode Island skyline and city streets",
+   "credit": "Photo: yeowatzup / Wikimedia Commons, CC BY 2.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Providence,_Rhode_Island_(2745403987).jpg",
+   "caption": "Providence"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Providence_City_Hall_interior.jpg/1280px-Providence_City_Hall_interior.jpg",
+   "alt": "The soaring interior atrium of Providence City Hall",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons, CC BY-SA 4.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Providence_City_Hall_interior.jpg",
+   "caption": "Providence City Hall atrium, a short walk from Westminster Street",
+   "afterSection": 1
+  },
+  {
+   "src": "https://images.cdn.appfolio.com/smithoakre/images/346c20a0-56f9-4f5e-993b-a4a27373be9a/medium.png",
+   "alt": "Interior of the top-floor loft at 755 Westminster Street",
+   "credit": "Listing photo: SOHO Management",
+   "caption": "The loft at 755 Westminster St",
+   "afterSection": 3
+  }
+ ],
+ "map": {
+  "lat": 41.8165,
+  "lon": -71.4285,
+  "label": "Westminster Street, Providence (approximate area)",
+  "zoom": 15
+ },
+ "sections": [
+  {
+   "heading": "Why Westminster Works",
+   "html": "<p>A nearby Westminster Street address earns a <strong>Walk Score of 95</strong> (\"Walker's Paradise\"), a Transit Score of 66 and a Bike Score of 74, according to <a href=\"https://www.walkscore.com/score/770-westminster-st-providence-ri-02903\" target=\"_blank\" rel=\"noopener\">Walk Score</a>. The same page places the surrounding Upper South Providence area among the city's six most walkable neighborhoods, and lists bus routes 17, 18, 19 and 31 right at the street. Commuter rail stations are about 0.9 miles away.</p>"
+  },
+  {
+   "heading": "Coffee & a Landmark",
+   "html": "<ul><li><strong>Coffee:</strong> <a href=\"https://www.thecorporatecafe.com/\" target=\"_blank\" rel=\"noopener\">The Corporate Cafe</a> at 40 Westminster Street is a coffee house, deli and pastry shop. Its site lists weekday hours, 7 AM to 3 PM Monday through Thursday and 7 AM to 2 PM on Friday.</li><li><strong>History:</strong> The <a href=\"https://en.wikipedia.org/wiki/Westminster_Arcade\" target=\"_blank\" rel=\"noopener\">Westminster Arcade</a> at 130 Westminster Street opened in 1828. This Greek Revival building, designed by Russell Warren and Tallman &amp; Bucklin, became a National Historic Landmark in 1976 and is described as the first enclosed shopping mall in the U.S. After a renovation that began in 2008, it reopened in 2013 as a mixed-use building.</li></ul>"
+  },
+  {
+   "heading": "Dinner",
+   "html": "<p><a href=\"https://www.rogueislandgroup.com/\" target=\"_blank\" rel=\"noopener\">Rogue Island Local Kitchen &amp; Bar</a> sits inside the Arcade at 65 Weybosset Street and has operated there since 2013. It serves farm-to-table New American brunch and dinner, plus a rotating list of Southeastern New England craft beers. Its site lists hours Wednesday through Sunday, with Monday and Tuesday closed, so check before you go. It also takes reservations and offers catering.</p>"
+  },
+  {
+   "heading": "Night Out",
+   "html": "<p>For cocktails, <a href=\"https://www.downtownprovidence.com/circe-restaurant-bar/\" target=\"_blank\" rel=\"noopener\">Circe Restaurant &amp; Bar</a> at 50 Weybosset Street is a New American restaurant and cocktail bar with dinner, brunch and nightlife energy, per the Downtown Providence listing.</p><p>Want something more classic? The <a href=\"https://en.wikipedia.org/wiki/Poirier%27s_Diner\" target=\"_blank\" rel=\"noopener\">West Side Diner</a> at 1380 Westminster Street is a 1947 Kullman stainless steel diner on the National Register of Historic Places, and it reopened in 2013. More ideas are in the <a href=\"https://www.goprovidence.com/downtown-providence/\" target=\"_blank\" rel=\"noopener\">GoProvidence downtown guide</a>.</p>"
+  },
+  {
+   "heading": "Home Base",
+   "html": "<p>A top-floor loft with soaring ceilings, exposed beams and brick, and a gas fireplace at <a href=\"https://smithoakre.appfolio.com/listings/detail/ce765af0-a46f-4fc8-a25f-5cfd4266fdc6\" target=\"_blank\" rel=\"noopener\">755 Westminster St, Unit #404</a> is available through SOHO Management. See the listing for current details.</p>"
+  }
+ ],
+ "businesses": [
+  {
+   "name": "The Corporate Cafe",
+   "url": "https://www.thecorporatecafe.com/",
+   "note": "coffee house and deli, 40 Westminster St"
+  },
+  {
+   "name": "Westminster Arcade",
+   "url": "https://en.wikipedia.org/wiki/Westminster_Arcade",
+   "note": "1828 National Historic Landmark"
+  },
+  {
+   "name": "Rogue Island Local Kitchen & Bar",
+   "url": "https://www.rogueislandgroup.com/",
+   "note": "farm-to-table dinner in the Arcade"
+  },
+  {
+   "name": "Circe Restaurant & Bar",
+   "url": "https://www.downtownprovidence.com/circe-restaurant-bar/",
+   "note": "cocktails, 50 Weybosset St"
+  },
+  {
+   "name": "West Side Diner",
+   "url": "https://en.wikipedia.org/wiki/Poirier%27s_Diner",
+   "note": "1947 Kullman diner, 1380 Westminster St"
+  }
+ ]
+}
