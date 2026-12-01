@@ -1,0 +1,86 @@
+{
+ "slug": "oaklawn-ave-cranston-coffee-bites-and-bike-path",
+ "title": "Living Near Oaklawn Ave, Cranston: Coffee, Bites & Trails",
+ "date": "2026-12-01",
+ "metaDescription": "A quick local guide to Oaklawn Ave in Cranston, RI: coffee, bagels, a lively bar, the Washington Secondary Bike Path and a historic mansion.",
+ "area": "Oaklawn Ave, Cranston, RI",
+ "excerpt": "A scannable guide to the Oaklawn Avenue area of Cranston: where to get coffee and bagels, grab a drink, and get outside.",
+ "intro": "Oaklawn Avenue sits in the Garden City side of Cranston, with everyday errands, local eateries and trail access close by. Here is a quick look at what is around the corner.",
+ "listing": {
+  "id": "3dc6435b-05cf-4193-8a2f-503d781f4481",
+  "address": "433 Oaklawn Ave, Unit 221, Cranston, RI 02920",
+  "url": "https://smithoakre.appfolio.com/listings/detail/3dc6435b-05cf-4193-8a2f-503d781f4481"
+ },
+ "images": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Liberty_Elm_Diner_aka_Central_Diner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "Exterior of the Liberty Elm Diner, a classic railcar-style diner, near Cranston",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Liberty_Elm_Diner_aka_Central_Diner.jpg",
+   "caption": "Near Cranston: a classic diner"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Reservoir_Avenue_Sewage_Pumping_Station_2013.jpg/1280px-Reservoir_Avenue_Sewage_Pumping_Station_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "The historic Reservoir Avenue Sewage Pumping Station building, near Cranston, Rhode Island",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Reservoir_Avenue_Sewage_Pumping_Station_2013.jpg",
+   "caption": "Near Cranston: a historic pumping station on Reservoir Ave",
+   "afterSection": 1
+  }
+ ],
+ "map": {
+  "lat": 41.7796,
+  "lon": -71.4367,
+  "label": "Cranston, RI",
+  "zoom": 15
+ },
+ "sections": [
+  {
+   "heading": "Neighborhood at a Glance",
+   "html": "<p>Oaklawn Avenue rates a <a href=\"https://www.walkscore.com/score/oaklawn-ave-cranston-ri-02920\" target=\"_blank\" rel=\"noopener\">Walk Score of 58 (\"Somewhat Walkable\")</a> and a Bike Score of 52, so some errands are on foot and others are a short drive. A bus line, the 30 Arlington/Oaklawn, runs along the avenue. Nearby green space includes the Oak Lawn Village Historic District and Meshanticut State Park.</p><p>For context, the citywide Walk Score for Cranston averages 51, so this stretch sits a bit above that. The Transit Score is 27, which means a car or bike will round out most weekly routines. The setting is residential, with the historic Oak Lawn Village district nearby.</p>"
+  },
+  {
+   "heading": "Coffee and Bagels",
+   "html": "<ul><li><strong>Naga Coffeehouse</strong> on Gansett Avenue serves espresso drinks, teas and breakfast, with a cafe room suited to studying or working remotely.</li><li><strong>Caffe Bon Ami</strong> on Park Avenue is a small cafe with espresso, pastries and a European feel.</li><li><strong>Cafe International</strong> is right on Oaklawn Avenue and is listed for bagels.</li></ul><p>Naga is tagged laptop-friendly with WiFi, which makes it an easy choice for a morning of work from home.</p>"
+  },
+  {
+   "heading": "Evening Pick",
+   "html": "<p><strong>The Joint Bar &amp; Grille</strong> on Oaklawn Avenue offers food, cocktails, live bands, pool and darts, and sports on the TVs. It is a casual, lively spot for a night out close to home.</p>"
+  },
+  {
+   "heading": "Get Outside",
+   "html": "<p>The <strong>Washington Secondary Bike Path</strong> follows an abandoned railway for 19 miles and is described as Rhode Island's longest bike path. Its Cranston access is off Garfield Avenue. For a walk through time, <strong>Sprague Mansion</strong>, run by the Cranston Historical Society, is at 1351 Cranston Street.</p><p>Another option is <strong>Pawtuxet Oxboes Park</strong> off Rhodes Place, a small nature reserve with a 2.3-mile Pawtuxet River Trail that is also known as a birding hotspot. Between the rail trail and the river, you have two different ways to stretch your legs without leaving Cranston.</p>"
+  },
+  {
+   "heading": "Home Available",
+   "html": "<p>A renovated 2 bedroom, 1.5 bath apartment at 433 Oaklawn Ave, Unit 221 is available 1/1/27. <a href=\"https://smithoakre.appfolio.com/listings/detail/3dc6435b-05cf-4193-8a2f-503d781f4481\" target=\"_blank\" rel=\"noopener\">See the listing</a> for details and photos.</p>"
+  }
+ ],
+ "businesses": [
+  {
+   "name": "Naga Coffeehouse",
+   "url": "https://nagacoffeehouse.com/",
+   "note": "Gansett Ave coffeehouse with a work-friendly cafe room"
+  },
+  {
+   "name": "Caffe Bon Ami",
+   "url": "https://caffebonami.com",
+   "note": "Park Ave espresso and pastries"
+  },
+  {
+   "name": "The Joint Bar & Grille",
+   "url": "https://www.visitrhodeisland.com/listing/the-joint-bar-%26-grille/6302/",
+   "note": "Oaklawn Ave bar with live bands, pool and darts"
+  },
+  {
+   "name": "Washington Secondary Bike Path",
+   "url": "https://www.google.com/maps/search/?api=1&query=Washington+Secondary+Bike+Path+Cranston+RI",
+   "note": "19-mile rail trail"
+  },
+  {
+   "name": "Sprague Mansion",
+   "url": "https://www.google.com/maps/search/?api=1&query=Sprague+Mansion+1351+Cranston+St+Cranston+RI",
+   "note": "Historic mansion run by the Cranston Historical Society"
+  }
+ ]
+}
