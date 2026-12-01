@@ -1,0 +1,412 @@
+{
+ "cranston-ri": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Liberty_Elm_Diner_aka_Central_Diner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "Central Diner",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Liberty_Elm_Diner_aka_Central_Diner.jpg",
+   "title": "File:Liberty Elm Diner aka Central Diner.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Liberty_Elm_Diner_aka_Central_Diner_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "Central Diner interior",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Liberty_Elm_Diner_aka_Central_Diner_interior.jpg",
+   "title": "File:Liberty Elm Diner aka Central Diner interior.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Reservoir_Avenue_Sewage_Pumping_Station_2013.jpg/1280px-Reservoir_Avenue_Sewage_Pumping_Station_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Reservoir Avenue Sewage Pumping Station is an historic site at Reservoir and Pontiac Avenues in Providence, Rhode Island. The site was built",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Reservoir_Avenue_Sewage_Pumping_Station_2013.jpg",
+   "title": "File:Reservoir Avenue Sewage Pumping Station 2013.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Snow_Leopard_Looking_Up.jpg/1280px-Snow_Leopard_Looking_Up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Snow Leopard Looking",
+   "author": "Eric Kilby from Somerville, MA, USA",
+   "license": "CC BY-SA 2.0",
+   "credit": "Photo: Eric Kilby from Somerville, MA, USA / Wikimedia Commons (CC BY-SA 2.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Snow_Leopard_Looking_Up.jpg",
+   "title": "File:Snow Leopard Looking Up.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Takin_Profile_%2822396375462%29.jpg/1280px-Takin_Profile_%2822396375462%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Takin Profile",
+   "author": "Eric Kilby from Somerville, MA, USA",
+   "license": "CC BY-SA 2.0",
+   "credit": "Photo: Eric Kilby from Somerville, MA, USA / Wikimedia Commons (CC BY-SA 2.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Takin_Profile_(22396375462).jpg",
+   "title": "File:Takin Profile (22396375462).jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bumpy_Pumpkin_with_Eyelashes_%2822398743745%29.jpg/1280px-Bumpy_Pumpkin_with_Eyelashes_%2822398743745%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Bumpy Pumpkin with Eyelashes",
+   "author": "Eric Kilby from Somerville, MA, USA",
+   "license": "CC BY-SA 2.0",
+   "credit": "Photo: Eric Kilby from Somerville, MA, USA / Wikimedia Commons (CC BY-SA 2.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Bumpy_Pumpkin_with_Eyelashes_(22398743745).jpg",
+   "title": "File:Bumpy Pumpkin with Eyelashes (22398743745).jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Zebras_Blending_Together_%2822385647962%29.jpg/1280px-Zebras_Blending_Together_%2822385647962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Zebras Blending Together",
+   "author": "Eric Kilby from Somerville, MA, USA",
+   "license": "CC BY-SA 2.0",
+   "credit": "Photo: Eric Kilby from Somerville, MA, USA / Wikimedia Commons (CC BY-SA 2.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Zebras_Blending_Together_(22385647962).jpg",
+   "title": "File:Zebras Blending Together (22385647962).jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/E.T._Pumpkin_%2822210719590%29.jpg/1280px-E.T._Pumpkin_%2822210719590%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "phone home",
+   "author": "Eric Kilby from Somerville, MA, USA",
+   "license": "CC BY-SA 2.0",
+   "credit": "Photo: Eric Kilby from Somerville, MA, USA / Wikimedia Commons (CC BY-SA 2.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:E.T._Pumpkin_(22210719590).jpg",
+   "title": "File:E.T. Pumpkin (22210719590).jpg",
+   "radiusM": 2500
+  }
+ ],
+ "elmhurst-providence-ri": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Smith_Street_Primary_School_2014-07-10_06.58.59.jpg/1280px-Smith_Street_Primary_School_2014-07-10_06.58.59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Smith Street Primary School . Photograph taken from Esten Street. Address on Smith Street side of the building is listed as 400 Smith Street",
+   "author": "Caffeinatedlibrarian",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: Caffeinatedlibrarian / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Smith_Street_Primary_School_2014-07-10_06.58.59.jpg",
+   "title": "File:Smith Street Primary School 2014-07-10 06.58.59.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/CharlesDowlerHouse.jpg/1280px-CharlesDowlerHouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Charles Dowler House",
+   "author": "Caffeinatedlibrarian",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: Caffeinatedlibrarian / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:CharlesDowlerHouse.jpg",
+   "title": "File:CharlesDowlerHouse.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Providence_Lying_In_Hospital%2C_Providence_RI.jpg/1280px-Providence_Lying_In_Hospital%2C_Providence_RI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Providence Lying-In Hospital , Providence Rhode Island",
+   "author": "John Phelan",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: John Phelan / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Providence_Lying_In_Hospital,_Providence_RI.jpg",
+   "title": "File:Providence Lying In Hospital, Providence RI.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Martin_Hall_Providence_College.jpg/1280px-Martin_Hall_Providence_College.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Martin Hall, Providence College, Providence Rhode Island. Formerly George M. Bradley House.",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Martin_Hall_Providence_College.jpg",
+   "title": "File:Martin Hall Providence College.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Dominic_Hall_Providence_College_RI.jpg/1280px-Dominic_Hall_Providence_College_RI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Dominic Hall , Providence College, Providence Rhode Island.",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Dominic_Hall_Providence_College_RI.jpg",
+   "title": "File:Dominic Hall Providence College RI.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Phillips_Memorial_Library_%28rear%29.jpg/1280px-Phillips_Memorial_Library_%28rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Phillips Memorial Library. Providence College, Providence Rhode Island. Designed by Kenneth DeMay of Sasaki, Dawson, DeMay Associates, 1969.",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Phillips_Memorial_Library_(rear).jpg",
+   "title": "File:Phillips Memorial Library (rear).jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Nathanael_Greene_Middle_School%2C_Providence_Rhode_Island.jpg/1280px-Nathanael_Greene_Middle_School%2C_Providence_Rhode_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Nathanael Greene Middle School, Providence Rhode Island",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Nathanael_Greene_Middle_School,_Providence_Rhode_Island.jpg",
+   "title": "File:Nathanael Greene Middle School, Providence Rhode Island.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Houses_on_Higgins_Avenue%2C_Providence.jpg/1280px-Houses_on_Higgins_Avenue%2C_Providence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Houses on Higgins Avenue, Providence",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Houses_on_Higgins_Avenue,_Providence.jpg",
+   "title": "File:Houses on Higgins Avenue, Providence.jpg",
+   "radiusM": 2500
+  }
+ ],
+ "needham-ri": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Over_230_construction_workers_on_the_Northwoods_construction_project_in_Johnston%2C_R.I.%2C_listened_to_a_fall_safety_presentation_by_OSHA_Area_Director_Patrick_Griffin._%2814405630592%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Over 230 construction workers on the Northwoods construction project in Johnston, R.I., listened to a fall safety presentation by OSHA Area ",
+   "author": "US Department of Labor",
+   "license": "Public domain",
+   "credit": "Photo: US Department of Labor / Wikimedia Commons (Public domain)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Over_230_construction_workers_on_the_Northwoods_construction_project_in_Johnston,_R.I.,_listened_to_a_fall_safety_presentation_by_OSHA_Area_Director_Patrick_Griffin._(14405630592).jpg",
+   "title": "File:Over 230 construction workers on the Northwoods construction project in Johnston, R.I., listened to a fall safety presentation by OSHA Area Director Patrick Griffin. (14405630592).jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bridge_on_the_Woonasquatucket_River_Greenway%2C_September_2018.JPG/1280px-Bridge_on_the_Woonasquatucket_River_Greenway%2C_September_2018.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "A bridge on the Woonasquatucket River Greenway in September 2018",
+   "author": "Pi.1415926535",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: Pi.1415926535 / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Bridge_on_the_Woonasquatucket_River_Greenway,_September_2018.JPG",
+   "title": "File:Bridge on the Woonasquatucket River Greenway, September 2018.JPG",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Woonasquatucket_River_Greenway%2C_September_2018.JPG/1280px-Woonasquatucket_River_Greenway%2C_September_2018.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Woonasquatucket River Greenway in September 2018",
+   "author": "Pi.1415926535",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: Pi.1415926535 / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Woonasquatucket_River_Greenway,_September_2018.JPG",
+   "title": "File:Woonasquatucket River Greenway, September 2018.JPG",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Hartford_Avenue_Fire_Station%2C_Providence_Rhode_Island.jpg/1280px-Hartford_Avenue_Fire_Station%2C_Providence_Rhode_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Engine 6, Hartford Avenue Station, Providence Rhode Island",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Hartford_Avenue_Fire_Station,_Providence_Rhode_Island.jpg",
+   "title": "File:Hartford Avenue Fire Station, Providence Rhode Island.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Woonasquatucket_River_Greenway_Providence.jpg/1280px-Woonasquatucket_River_Greenway_Providence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Woonasquatucket River Greenway bicycle path, Glenbridge Avenue, Providence RI",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Woonasquatucket_River_Greenway_Providence.jpg",
+   "title": "File:Woonasquatucket River Greenway Providence.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Neutaconkanut_Park%2C_Providence.jpg/1280px-Neutaconkanut_Park%2C_Providence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Neutaconkanut Park, in the Silver Lake neighborhood of Providence, Rhode Island",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Neutaconkanut_Park,_Providence.jpg",
+   "title": "File:Neutaconkanut Park, Providence.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Providence_%28Rhode_Island%29_Turner_Hall.jpg/1280px-Providence_%28Rhode_Island%29_Turner_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Providence Turner Hall, 118 Glenbridge Ave (formerly Merino Avenue), Providence, RI. Built in December 1909, architect: Adolf Kurze, Sr. [ 1",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Providence_(Rhode_Island)_Turner_Hall.jpg",
+   "title": "File:Providence (Rhode Island) Turner Hall.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tikal_Meat_Market%2C_Providence_Rhode_Island.jpg/1280px-Tikal_Meat_Market%2C_Providence_Rhode_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Tikal Meat Market, Hartford Avenue, Providence Rhode Island. \"Central American and American Products\".",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Tikal_Meat_Market,_Providence_Rhode_Island.jpg",
+   "title": "File:Tikal Meat Market, Providence Rhode Island.jpg",
+   "radiusM": 2500
+  }
+ ],
+ "providence-ri": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Providence%2C_Rhode_Island_%282745403987%29.jpg/1280px-Providence%2C_Rhode_Island_%282745403987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Providence, Rhode Island",
+   "author": "yeowatzup",
+   "license": "CC BY 2.0",
+   "credit": "Photo: yeowatzup / Wikimedia Commons (CC BY 2.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Providence,_Rhode_Island_(2745403987).jpg",
+   "title": "File:Providence, Rhode Island (2745403987).jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Providence%2C_Rhode_Island_%282744029884%29.jpg/1280px-Providence%2C_Rhode_Island_%282744029884%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Providence, Rhode Island",
+   "author": "yeowatzup",
+   "license": "CC BY 2.0",
+   "credit": "Photo: yeowatzup / Wikimedia Commons (CC BY 2.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Providence,_Rhode_Island_(2744029884).jpg",
+   "title": "File:Providence, Rhode Island (2744029884).jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Providence_City_Hall_interior.jpg/1280px-Providence_City_Hall_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Atrium of Providence City Hall.",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Providence_City_Hall_interior.jpg",
+   "title": "File:Providence City Hall interior.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Providence_City_Council_Chambers.jpg/1280px-Providence_City_Council_Chambers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Providence City Council Chambers in Providence City Hall interior.",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Providence_City_Council_Chambers.jpg",
+   "title": "File:Providence City Council Chambers.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bike_the_Night_with_Mayor_Elorza.jpg/1280px-Bike_the_Night_with_Mayor_Elorza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Providence Mayor Jorge Elorza addresses riders before the start of his quarterly public bike ride though Providence.",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Bike_the_Night_with_Mayor_Elorza.jpg",
+   "title": "File:Bike the Night with Mayor Elorza.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Providence%2C_United_States_%28Unsplash%29.jpg/1280px-Providence%2C_United_States_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Providence, United States",
+   "author": "Ken Wu kenwul",
+   "license": "CC0",
+   "credit": "Photo: Ken Wu kenwul / Wikimedia Commons (CC0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Providence,_United_States_(Unsplash).jpg",
+   "title": "File:Providence, United States (Unsplash).jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/New_England_Fall_%28150372107%29.jpeg/1280px-New_England_Fall_%28150372107%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "500px provided description: New England Fall [#trees ,#leaf ,#season ,#seasonal ,#colorful ,#suburbs ,#rhode island ,#Fall ,#New England ,#F",
+   "author": "Peter Alt",
+   "license": "CC BY 3.0",
+   "credit": "Photo: Peter Alt / Wikimedia Commons (CC BY 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:New_England_Fall_(150372107).jpeg",
+   "title": "File:New England Fall (150372107).jpeg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Exchange_Place%2C_Providence%2C_Near_the_Turn_of_the_Century.jpg/1280px-Exchange_Place%2C_Providence%2C_Near_the_Turn_of_the_Century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Exchange Place, Providence, Near the Turn of the Century",
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "credit": "Photo: Unknown author Unknown author / Wikimedia Commons (Public domain)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Exchange_Place,_Providence,_Near_the_Turn_of_the_Century.jpg",
+   "title": "File:Exchange Place, Providence, Near the Turn of the Century.jpg",
+   "radiusM": 2500
+  }
+ ],
+ "warren-ri": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Aerial_view_of_Barrington%2C_Rhode_Island.jpg/1280px-Aerial_view_of_Barrington%2C_Rhode_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Aerial view of the County Road bridge connecting western Barrington, Rhode Island to its eastern portion.",
+   "author": "Brian McGuirk",
+   "license": "CC BY-SA 2.0",
+   "credit": "Photo: Brian McGuirk / Wikimedia Commons (CC BY-SA 2.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Barrington,_Rhode_Island.jpg",
+   "title": "File:Aerial view of Barrington, Rhode Island.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Kickemuit_River_display_plaque.jpg/1280px-Kickemuit_River_display_plaque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Kickemuit River display plaque on the Warren Bike Path.",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Kickemuit_River_display_plaque.jpg",
+   "title": "File:Kickemuit River display plaque.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kickemuit_River_panorama.jpg/1280px-Kickemuit_River_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Kickamuit/Kickemuit River panorama taken at Warren Bike Path. Remains of train bridge in middle.",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Kickemuit_River_panorama.jpg",
+   "title": "File:Kickemuit River panorama.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sunbeams_in_Bristol%2C_RI_%282006%29.jpg/1280px-Sunbeams_in_Bristol%2C_RI_%282006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "A boardwalk off the East Bay Bike Path in Bristol, Rhode Island, built by the Audubon Society of Rhode Island (their Environmental Education",
+   "author": "Rhododendrites",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Rhododendrites / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Sunbeams_in_Bristol,_RI_(2006).jpg",
+   "title": "File:Sunbeams in Bristol, RI (2006).jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Warren%2C_RI_02885%2C_USA_-_panoramio.jpg/1280px-Warren%2C_RI_02885%2C_USA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Warren, RI 02885, USA",
+   "author": "LEONARDO DASILVA",
+   "license": "CC BY 3.0",
+   "credit": "Photo: LEONARDO DASILVA / Wikimedia Commons (CC BY 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Warren,_RI_02885,_USA_-_panoramio.jpg",
+   "title": "File:Warren, RI 02885, USA - panoramio.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/St._John%27s_Episcopal_Church%2C_Barrington%2C_Rhode_Island.jpg/1280px-St._John%27s_Episcopal_Church%2C_Barrington%2C_Rhode_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "St. John's Episcopal Church, Barrington, Rhode Island",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:St._John%27s_Episcopal_Church,_Barrington,_Rhode_Island.jpg",
+   "title": "File:St. John's Episcopal Church, Barrington, Rhode Island.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/St._Jean_Baptiste_Church%2C_Warren%2C_Rhode_Island.jpg/1280px-St._Jean_Baptiste_Church%2C_Warren%2C_Rhode_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "St. Jean Baptiste Church at 324 Main Street, Warren, Rhode Island",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:St._Jean_Baptiste_Church,_Warren,_Rhode_Island.jpg",
+   "title": "File:St. Jean Baptiste Church, Warren, Rhode Island.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/George_Hail_Public_Library_Warren_Rhode_Island.jpg/1280px-George_Hail_Public_Library_Warren_Rhode_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "George Hail Public Library. 530 Main St, Warren, RI 02885",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:George_Hail_Public_Library_Warren_Rhode_Island.jpg",
+   "title": "File:George Hail Public Library Warren Rhode Island.jpg",
+   "radiusM": 2500
+  }
+ ]
+}

@@ -1,4 +1,42 @@
 {
- "elmhurst-providence-ri": {"name": "Elmhurst, Providence, RI", "city": "Providence", "state": "RI", "lat": 41.8381, "lon": -71.4295, "walkScoreUrl": "https://www.walkscore.com/RI/Providence"},
- "warren-ri": {"name": "Warren, RI", "city": "Warren", "state": "RI", "lat": 41.7298, "lon": -71.2826, "walkScoreUrl": "https://www.walkscore.com/RI/Warren"}
+ "cranston-ri": {
+  "name": "Cranston, RI",
+  "city": "Cranston",
+  "state": "RI",
+  "lat": 41.7796,
+  "lon": -71.4367,
+  "walkScoreUrl": "https://www.walkscore.com/RI/Cranston"
+ },
+ "elmhurst-providence-ri": {
+  "name": "Elmhurst, Providence, RI",
+  "city": "Providence",
+  "state": "RI",
+  "lat": 41.8381,
+  "lon": -71.4295,
+  "walkScoreUrl": "https://www.walkscore.com/RI/Providence"
+ },
+ "needham-ri": {
+  "name": "Needham, RI",
+  "city": "Needham",
+  "state": "RI",
+  "lat": 41.807,
+  "lon": -71.4743,
+  "walkScoreUrl": "https://www.walkscore.com/RI/Needham"
+ },
+ "providence-ri": {
+  "name": "Providence, RI",
+  "city": "Providence",
+  "state": "RI",
+  "lat": 41.824,
+  "lon": -71.4128,
+  "walkScoreUrl": "https://www.walkscore.com/RI/Providence"
+ },
+ "warren-ri": {
+  "name": "Warren, RI",
+  "city": "Warren",
+  "state": "RI",
+  "lat": 41.7298,
+  "lon": -71.2826,
+  "walkScoreUrl": "https://www.walkscore.com/RI/Warren"
+ }
 }
