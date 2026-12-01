@@ -17,7 +17,7 @@ const bank = read('photo-bank.json', {});
 
 // 1) Make sure every listing city has an area entry (geocoded once via OpenStreetMap Nominatim).
 const cities = new Map();
-for (const l of listings) if (l.city && l.state) cities.set(slugify(l.city + ' ' + l.state), { city: l.city, state: l.state });
+for (const l of listings) if (l.city && l.state && !l.commercial) cities.set(slugify(l.city + ' ' + l.state), { city: l.city, state: l.state });
 for (const [key, { city, state }] of cities) {
   if (areas[key]) continue;
   try {

@@ -15,14 +15,6 @@
   "lon": -71.4295,
   "walkScoreUrl": "https://www.walkscore.com/RI/Providence"
  },
- "needham-ri": {
-  "name": "Needham, RI",
-  "city": "Needham",
-  "state": "RI",
-  "lat": 41.807,
-  "lon": -71.4743,
-  "walkScoreUrl": "https://www.walkscore.com/RI/Needham"
- },
  "providence-ri": {
   "name": "Providence, RI",
   "city": "Providence",

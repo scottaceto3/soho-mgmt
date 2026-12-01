@@ -83,6 +83,7 @@ try {
   html = await r.text();
 } catch (e) { console.error('Listing fetch failed, keeping last good file:', e.message); process.exit(0); }
 const items = parse(html);
+items.forEach(x => { x.commercial = /office|commercial|retail|warehouse|industrial|storefront|restaurant space|medical space/i.test(x.title + ' ' + x.description.slice(0, 200)); });
 if (!items.length && !/no (current )?(listings|results|vacanc)|0 results|no units/i.test(html)) {
   console.error('Parsed 0 listings and page did not say "none"; keeping last good file.'); process.exit(0);
 }
