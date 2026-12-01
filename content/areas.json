@@ -1,0 +1,4 @@
+{
+ "elmhurst-providence-ri": {"name": "Elmhurst, Providence, RI", "city": "Providence", "state": "RI", "lat": 41.8381, "lon": -71.4295, "walkScoreUrl": "https://www.walkscore.com/RI/Providence"},
+ "warren-ri": {"name": "Warren, RI", "city": "Warren", "state": "RI", "lat": 41.7298, "lon": -71.2826, "walkScoreUrl": "https://www.walkscore.com/RI/Warren"}
+}

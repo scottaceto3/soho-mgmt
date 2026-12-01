@@ -1,0 +1,31 @@
+name: Sync blog data
+# Refreshes content/listings.json, content/areas.json and content/photo-bank.json so the weekly local-guide
+# routine can read everything from the repo (no live fetches, no approvals, no computer needed).
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sync-data
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/sync-listings.mjs
+      - run: node scripts/sync-areas.mjs
+      - name: Commit changes
+        run: |
+          git config user.name "soho-data-sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/listings.json content/areas.json content/photo-bank.json
+          if git diff --cached --quiet; then echo "No data changes."; exit 0; fi
+          git commit -m "chore: sync blog data (listings, areas, photo bank)"
+          git pull --rebase origin main
+          git push origin HEAD:main
