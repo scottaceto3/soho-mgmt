@@ -15,6 +15,14 @@
   "lon": -71.4295,
   "walkScoreUrl": "https://www.walkscore.com/RI/Providence"
  },
+ "fall-river-ri": {
+  "name": "Fall River, RI",
+  "city": "Fall River",
+  "state": "RI",
+  "lat": 41.4974,
+  "lon": -71.8138,
+  "walkScoreUrl": "https://www.walkscore.com/RI/Fall_River"
+ },
  "providence-ri": {
   "name": "Providence, RI",
   "city": "Providence",

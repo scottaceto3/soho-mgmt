@@ -163,6 +163,88 @@
    "radiusM": 2500
   }
  ],
+ "fall-river-ri": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/AAC_%28Yawgoog%29.JPG/1280px-AAC_%28Yawgoog%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Ashaway Aquatics center (aka: Yawgoog Yacht club or YYC) at Camp Yawgoog",
+   "author": "KB1KOI at English Wikipedia ( Original text: KB1KOI )",
+   "license": "CC BY 3.0",
+   "credit": "Photo: KB1KOI at English Wikipedia ( Original text: KB1KOI ) / Wikimedia Commons (CC BY 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:AAC_(Yawgoog).JPG",
+   "title": "File:AAC (Yawgoog).JPG",
+   "radiusM": 10000
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Yawgoog.JPG/1280px-Camp_Yawgoog.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Camp Yawgoog",
+   "author": "KB1KOI at English Wikipedia .",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: KB1KOI at English Wikipedia . / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Camp_Yawgoog.JPG",
+   "title": "File:Camp Yawgoog.JPG",
+   "radiusM": 10000
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/DawnsonBrownGates.JPG/1280px-DawnsonBrownGates.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "T. Dawnson Brown Gates of the Yawgoog Scout Reservation",
+   "author": "User:KB1KOI",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: User:KB1KOI / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:DawnsonBrownGates.JPG",
+   "title": "File:DawnsonBrownGates.JPG",
+   "radiusM": 10000
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Waterfront_at_Camp_Three_Point%2C_Yawgoog_Scout_Reservation.jpg/1280px-Waterfront_at_Camp_Three_Point%2C_Yawgoog_Scout_Reservation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Camp Yawgoog",
+   "author": "KB1KOI .",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: KB1KOI . / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Waterfront_at_Camp_Three_Point,_Yawgoog_Scout_Reservation.jpg",
+   "title": "File:Waterfront at Camp Three Point, Yawgoog Scout Reservation.jpg",
+   "radiusM": 10000
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Dining_hall_at_Camp_Medicine_Bow%2C_Yawgoog_Scout_Reservation.jpg/1280px-Dining_hall_at_Camp_Medicine_Bow%2C_Yawgoog_Scout_Reservation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Camp Yawgoog Medicine Bow Week 2 at lunch time Shown: Michael Fricker, BP Scoutmaster",
+   "author": "KB1KOI at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: KB1KOI at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Dining_hall_at_Camp_Medicine_Bow,_Yawgoog_Scout_Reservation.jpg",
+   "title": "File:Dining hall at Camp Medicine Bow, Yawgoog Scout Reservation.jpg",
+   "radiusM": 10000
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Medicine_Bow_waterfront.jpg/1280px-Medicine_Bow_waterfront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Camp Yawgoog",
+   "author": "KB1KOI at en.wikipedia",
+   "license": "CC BY-SA 3.0",
+   "credit": "Photo: KB1KOI at en.wikipedia / Wikimedia Commons (CC BY-SA 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Medicine_Bow_waterfront.jpg",
+   "title": "File:Medicine Bow waterfront.jpg",
+   "radiusM": 10000
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Wedding_and_Ute_Trail_219.jpg/1280px-Wedding_and_Ute_Trail_219.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Wedding and Ute Trail",
+   "author": "Genamuwi at en.wikipedia",
+   "license": "Public domain",
+   "credit": "Photo: Genamuwi at en.wikipedia / Wikimedia Commons (Public domain)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Wedding_and_Ute_Trail_219.jpg",
+   "title": "File:Wedding and Ute Trail 219.jpg",
+   "radiusM": 10000
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Narragansett_Trail_-_First_Baptist_Church_on_Pendleton_Hill_%28opposite_Groton_Sportsman_Club_preserve%29.jpg/1280px-Narragansett_Trail_-_First_Baptist_Church_on_Pendleton_Hill_%28opposite_Groton_Sportsman_Club_preserve%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Narragansett Trail - First Baptist Church opposite Groton Sportsman Club land.",
+   "author": "Morrow Long",
+   "license": "CC BY 3.0",
+   "credit": "Photo: Morrow Long / Wikimedia Commons (CC BY 3.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Narragansett_Trail_-_First_Baptist_Church_on_Pendleton_Hill_(opposite_Groton_Sportsman_Club_preserve).jpg",
+   "title": "File:Narragansett Trail - First Baptist Church on Pendleton Hill (opposite Groton Sportsman Club preserve).jpg",
+   "radiusM": 10000
+  }
+ ],
  "providence-ri": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Providence%2C_Rhode_Island_%282745403987%29.jpg/1280px-Providence%2C_Rhode_Island_%282745403987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
