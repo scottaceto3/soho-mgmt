@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-02T15:05:43.313Z",
- "count": 17,
+ "updated": "2026-12-03T19:30:46.774Z",
+ "count": 18,
  "listings": [
+  {
+   "id": "c4f93eae-4b87-4bad-a382-4834474fc393",
+   "url": "https://smithoakre.appfolio.com/listings/detail/c4f93eae-4b87-4bad-a382-4834474fc393",
+   "title": "Cozy 1 Bed/ 1 Bath in Edgewood",
+   "address": "169 Albert Ave. - Unit 2 Rent Ready",
+   "city": "Cranston",
+   "state": "RI",
+   "zip": "02905",
+   "rent": 2300,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "available": "12/15/26",
+   "description": "This charming second-floor apartment in Cranston’s Edgewood neighborhood features one bedroom, one bathroom, and modern updates that give the space a fresh, inviting feel. The kitchen is equipped with stainless steel appliances, and an in-unit washer and dryer makes laundry day easy. This unit also comes with a private deck. Plus, all utilities included!",
+   "image": "https://images.cdn.appfolio.com/smithoakre/images/de26aad7-2a0a-4595-99c6-89362cd803da/medium.jpeg",
+   "order": 0,
+   "commercial": false
+  },
+  {
+   "id": "217af589-57dd-4b2d-927b-c5c619613e92",
+   "url": "https://smithoakre.appfolio.com/listings/detail/217af589-57dd-4b2d-927b-c5c619613e92",
+   "title": "Charming 3-Bed, 2-Bath Home with Modern Upgrades in Providence, RI",
+   "address": "22 Longmont Street - 22 Longmont Street Unit 2",
+   "city": "Providence",
+   "state": "RI",
+   "zip": "02908",
+   "rent": 2300,
+   "beds": 3,
+   "baths": 2,
+   "sqft": null,
+   "available": "1/1/27",
+   "description": "Discover this beautifully updated 3-bedroom, 2-bath home in the heart of Providence, RI. Featuring a spacious master suite with its own private bath, this home offers comfort and convenience. Newly updated with modern granite countertops, brand-new appliances, and stylish finishes throughout. Shared laundry is available in the basement. Perfect for entertaining or relaxing, this move-in-ready h...",
+   "image": "https://images.cdn.appfolio.com/smithoakre/images/dfb5dd8c-fa2e-4f58-87c6-3e5d2772d1fa/medium.jpeg",
+   "order": 2,
+   "commercial": false
+  },
   {
    "id": "df705159-5695-4136-8558-8e6a4fee9d9a",
    "url": "https://smithoakre.appfolio.com/listings/detail/df705159-5695-4136-8558-8e6a4fee9d9a",
@@ -17,7 +53,7 @@
    "available": "1/1/27",
    "description": "Welcome to this recently updated 3-bedroom, 1-bathroom apartment conveniently located just off Plymouth Avenue in Fall River! This move-in-ready unit offers a comfortable and inviting living space, perfect for anyone looking for a fresh place to call home. Featuring recent updates throughout, this apartment combines comfort, convenience, and a great location. With three generously sized bedroo...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/32fe5530-1e80-4989-b20e-0c3f58b6baae/medium.png",
-   "order": 0,
+   "order": 4,
    "commercial": false
   },
   {
@@ -35,7 +71,7 @@
    "available": "1/1/27",
    "description": "Welcome to this recently updated 3-bedroom, 1-bathroom apartment conveniently located just off Plymouth Avenue in Fall River! This move-in-ready unit offers a comfortable and inviting living space, perfect for anyone looking for a fresh place to call home. Featuring recent updates throughout, this apartment combines comfort, convenience, and a great location. With three generously sized bedroo...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/41579bfb-c209-414b-b301-49d9e3d2f56f/medium.png",
-   "order": 2,
+   "order": 6,
    "commercial": false
   },
   {
@@ -53,7 +89,7 @@
    "available": "Now",
    "description": "Just updated unit available at Dean Estates in beautiful Oaklawn near Garden City! Enjoy spacious living with ceramic tile in the kitchen and bath, wood-style flooring throughout, and a modern kitchen with range, refrigerator, dishwasher, and disposal. Water, Sewer, and Heat Included! Washer and dryer units are shared and available in the building. The property features lush landscaping and nea...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/efc873e7-e2aa-4ea2-becf-1365a8175e7f/medium.jpg",
-   "order": 4,
+   "order": 8,
    "commercial": false
   },
   {
@@ -71,7 +107,7 @@
    "available": "1/1/27",
    "description": "Be the first to enjoy this completely renovated 2-bedroom, 1-bathroom apartment, thoughtfully updated from the ground up with modern comfort and style in mind. Featuring a spacious living area, generous walk-in closets, and a convenient half bath off the primary bedroom, this apartment offers plenty of room to live, relax, and entertain. With new finishes and a fresh, modern feel throughout, th...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/3a246abe-c666-4305-9897-2027e3dc31cd/medium.jpeg",
-   "order": 6,
+   "order": 10,
    "commercial": false
   },
   {
@@ -89,7 +125,7 @@
    "available": "Now",
    "description": "Spacious 1 bed/ 1 bath available at Dean Estates in beautiful Oaklawn near Garden City! Enjoy spacious living with ceramic tile in the kitchen and bath, wood-style flooring throughout, and a modern kitchen with range, refrigerator, dishwasher, and disposal. Water, Sewer, and Heat Included! This apartment also features a large sliding door which allows you to walk right out into the back of the ...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/d6c03b14-202a-47ba-b632-2f96af722856/medium.png",
-   "order": 8,
+   "order": 12,
    "commercial": false
   },
   {
@@ -107,7 +143,7 @@
    "available": "Now",
    "description": "Check out this spacious 2 bed, 1.5 bath apartment minutes from Garden City! Our extra spacious apartments include ceramic tile floors in the bath and kitchen area, as well as classic wood style flooring in living room and bedrooms. The master bedroom has a private half bath. The modern kitchens include range, refrigerators, and dishwashers. Enjoy a convenient laundry room in the building and pl...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/7021825a-412a-4927-aca3-d3274d3456e5/medium.jpeg",
-   "order": 10,
+   "order": 14,
    "commercial": false
   },
   {
@@ -125,7 +161,7 @@
    "available": "Now",
    "description": "Discover this cozy & renovated 1-bedroom, 1-bath apartment in the heart of Providence! Conveniently located just minutes from Providence College and Federal Hill, this modern apartment offers the perfect blend of style and convenience. Enjoy a stunning kitchen featuring stainless steel appliances, granite countertops, and contemporary finishes throughout. Efficient mini-split heating and air co...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/e3fc1189-66ed-448d-a054-47536101f7fd/medium.jpeg",
-   "order": 12,
+   "order": 16,
    "commercial": false
   },
   {
@@ -143,7 +179,7 @@
    "available": "1/1/27",
    "description": "Be the first to enjoy this completely renovated 2-bedroom, 1-bathroom apartment, thoughtfully updated from the ground up with modern comfort and style in mind. Featuring a spacious living area, generous walk-in closets, and a convenient half bath off the primary bedroom, this apartment offers plenty of room to live, relax, and entertain. With new finishes and a fresh, modern feel throughout, th...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/c8f170f4-f01f-43c6-893a-a8814dab2384/medium.jpg",
-   "order": 14,
+   "order": 18,
    "commercial": false
   },
   {
@@ -161,7 +197,7 @@
    "available": "7/1/27",
    "description": "Pristine and move-in ready furnished single-family rental in the desirable Elmhurst neighborhood! This spacious home features hardwood floors throughout, 4 bedrooms plus a bonus room that can be used as a 5th bedroom, 2 full baths, and over 2,300 sq ft of finished living space. The open-concept layout includes a large chef’s kitchen, dining area, and living room, plus a finished basement with w...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/2b396129-97b2-4720-8b31-46bf2bf8e322/medium.jpeg",
-   "order": 16,
+   "order": 20,
    "commercial": false
   },
   {
@@ -179,25 +215,7 @@
    "available": "12/24/26",
    "description": "This luxurious 3-bedroom apartment on the 3rd floor is conveniently located right off of Smith Street, granting easy access to Federal Hill, Providence College, downtown Providence, and more! Residents are provided with modern kitchen appliances including a dishwasher, refrigerator and microwave! Not only this but tenants are provided with an in-unit washer/dryer for extra comfort. Water/ sewer...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/fadbb244-c5d1-4190-891f-b1b30cf343d5/medium.png",
-   "order": 18,
-   "commercial": false
-  },
-  {
-   "id": "8191fe7b-5a49-4c51-a6ad-d106c0103bb4",
-   "url": "https://smithoakre.appfolio.com/listings/detail/8191fe7b-5a49-4c51-a6ad-d106c0103bb4",
-   "title": "Coming Soon! Newly Renovated First Floor 3 Bed/2 Bath",
-   "address": "11 Higgins Ave - Unit 1",
-   "city": "Providence",
-   "state": "RI",
-   "zip": "02903",
-   "rent": 2600,
-   "beds": 3,
-   "baths": 2,
-   "sqft": null,
-   "available": "12/15/26",
-   "description": "Welcome to this completely renovated first-floor apartment offering modern comfort, style, and convenience. This spacious 3-bedroom, 2-bathroom home features an open-concept kitchen and living area, creating a bright and inviting space perfect for everyday living and entertaining. The beautifully updated kitchen boasts sleek quartz countertops, stainless steel appliances, and plenty of cabin...",
-   "image": "https://images.cdn.appfolio.com/smithoakre/images/18ab9293-b0d8-426d-88ce-654356f0fb68/medium.png",
-   "order": 20,
+   "order": 22,
    "commercial": false
   },
   {
@@ -215,7 +233,7 @@
    "available": "Now",
    "description": "Welcome home to this bright and spacious first-floor 2-bedroom, 1-bathroom apartment featuring a private entrance, private driveway, and your own backyard space. The inviting double-parlor layout offers flexible living and dining space with plenty of natural light throughout. Enjoy an updated kitchen and bathroom, convenient basement storage, and laundry hookups for added ease. With a great com...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/4a52b251-0f3b-4492-8829-c63f1620c594/medium.png",
-   "order": 22,
+   "order": 24,
    "commercial": false
   },
   {
@@ -233,7 +251,7 @@
    "available": "1/1/27",
    "description": "Be the first to enjoy this completely renovated 2-bedroom, 1-bathroom apartment, thoughtfully updated from the ground up with modern comfort and style in mind. Featuring a spacious living area, generous walk-in closets, and a convenient half bath off the primary bedroom, this apartment offers plenty of room to live, relax, and entertain. With new finishes and a fresh, modern feel throughout, th...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/ca32c450-7e22-4920-b4eb-8d1ecec10b04/medium.jpg",
-   "order": 24,
+   "order": 26,
    "commercial": false
   },
   {
@@ -251,7 +269,7 @@
    "available": "Now",
    "description": "Live in the heart of Downtown Providence in this top-floor loft. The bright, open space features soaring ceilings, original exposed beams and brick, inlaid hardwood floors, and a gas fireplace. The building offers a secure entry door and secure mail area. The eat-in kitchen includes stainless steel appliances, a center island, and high ceilings. A private deck provides space for morning coff...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/346c20a0-56f9-4f5e-993b-a4a27373be9a/medium.png",
-   "order": 26,
+   "order": 28,
    "commercial": false
   },
   {
@@ -269,7 +287,7 @@
    "available": "Now",
    "description": "Spacious 3-bedroom, 1-bath 3rd-floor apartment on Pembroke Ave available in a convenient Providence location. This bright third floor unit offers a kitchen with a dishwasher, stove, microwave, and fridge. There is a great sized living room, three large bedrooms, and a full bathroom. Enjoy the convenience of a washer and dryer in the basement! Water, sewer, and 1 off street parking spot is incl...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/119bf333-19ff-4be5-bc42-f908fb87697b/medium.jpeg",
-   "order": 28,
+   "order": 30,
    "commercial": false
   },
   {
@@ -287,7 +305,7 @@
    "available": "Now",
    "description": "Spacious 3-bedroom, 1-bath 2nd floor apartment on Pembroke Ave available just steps from Providence College perfect for students looking for a convenient off-campus setup! This well-located unit offers easy access to campus, nearby shops, restaurants, and public transit, making daily living simple and comfortable. Great opportunity to secure a clean, practical space in a prime neighborhood.",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/9d6279a0-7bbd-4740-bcad-74212299236f/medium.png",
-   "order": 30,
+   "order": 32,
    "commercial": false
   },
   {
@@ -305,7 +323,7 @@
    "available": "Now",
    "description": "Professional office space available for lease in the heart of Downtown Needham. Located at 10 Oak Street, Unit 4, this approximately 110± sq. ft. private office is perfectly suited for attorneys, therapists, accountants, insurance professionals, financial advisors, consultants, remote professionals, and other small businesses seeking a professional workspace. Enjoy a highly desirable location j...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/cd73c997-ad04-4522-9a67-19adeaeb44c0/medium.jpeg",
-   "order": 32,
+   "order": 34,
    "commercial": true
   }
  ]
