@@ -5,6 +5,9 @@ const v = '?v=' + Date.now();
 const fails = [];
 const fail = (m) => { fails.push(m); console.log('FAIL', m); };
 const ok = (m) => console.log('ok  ', m);
+// Warnings show in the log + run summary but don't fail the run (no email).
+const warns = [];
+const warn = (m) => { warns.push(m); console.log('WARN', m); console.log(`::warning::${m}`); };
 
 async function get(path, { json = false, qs = true } = {}) {
   const url = BASE + path + (qs ? v : '');
@@ -42,7 +45,8 @@ if (prem) {
   if (!Array.isArray(prem.premium)) fail('/premium.json missing "premium" array');
   else if (ids.size) {
     const stale = prem.premium.filter((id) => !ids.has(id));
-    stale.length ? fail(`/premium.json has ${stale.length} stale id(s): ${stale.join(', ')}`) : ok('/premium.json ids all live');
+    // A leased/removed featured unit is simply not shown as featured by the site, so this is a warning, not a failure.
+    stale.length ? warn(`/premium.json has ${stale.length} stale id(s) (unit leased/removed — remove from premium.json): ${stale.join(', ')}`) : ok('/premium.json ids all live');
   }
 }
 
@@ -70,16 +74,25 @@ if (sm && !/<urlset/.test(sm)) fail('/sitemap.xml not a valid sitemap');
 await get('/robots.txt');
 await get('/reviews.json', { json: true });
 
-// 6. Source of truth (AppFolio) vs API
-try {
-  const r = await fetch('https://smithoakre.appfolio.com/listings', { headers: { 'User-Agent': 'soho-health-check' } });
-  const t = await r.text();
-  if (r.status !== 200) fail(`appfolio listings -> HTTP ${r.status}`);
-  else if (list?.length) {
-    const n = (t.match(/listing-item|js-listing-item/g) || []).length;
-    ok(`appfolio loads (${n} item markers vs ${list.length} in API)`);
+// 6. Source of truth (AppFolio) vs API — third-party site, so retry once and only warn (the site serves from its own API).
+{
+  let last = '';
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const r = await fetch('https://smithoakre.appfolio.com/listings', { headers: { 'User-Agent': 'soho-health-check' }, signal: AbortSignal.timeout(20000) });
+      const t = await r.text();
+      if (r.status !== 200) { last = `HTTP ${r.status}`; }
+      else {
+        const n = (t.match(/listing-item|js-listing-item/g) || []).length;
+        ok(`appfolio loads (${n} item markers vs ${list?.length ?? 0} in API)`);
+        last = '';
+        break;
+      }
+    } catch (e) { last = e.message; }
+    if (attempt === 1) await new Promise((res) => setTimeout(res, 5000));
   }
-} catch (e) { fail(`appfolio -> ${e.message}`); }
+  if (last) warn(`appfolio listings unreachable -> ${last}`);
+}
 
 if (fails.length) { console.error('\n' + fails.length + ' problem(s):\n- ' + fails.join('\n- ')); process.exit(1); }
-console.log('\nAll checks passed.');
+console.log(warns.length ? `\nAll checks passed (${warns.length} warning(s)).` : '\nAll checks passed.');
