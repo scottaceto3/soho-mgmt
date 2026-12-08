@@ -7,6 +7,14 @@
   "lon": -71.4367,
   "walkScoreUrl": "https://www.walkscore.com/RI/Cranston"
  },
+ "east-greenwich-ri": {
+  "name": "East Greenwich, RI",
+  "city": "East Greenwich",
+  "state": "RI",
+  "lat": 41.6604,
+  "lon": -71.4559,
+  "walkScoreUrl": "https://www.walkscore.com/RI/East_Greenwich"
+ },
  "elmhurst-providence-ri": {
   "name": "Elmhurst, Providence, RI",
   "city": "Providence",
