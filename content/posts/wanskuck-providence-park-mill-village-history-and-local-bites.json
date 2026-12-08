@@ -1,0 +1,97 @@
+{
+ "slug": "wanskuck-providence-park-mill-village-history-and-local-bites",
+ "title": "Wanskuck, Providence: A 25-Acre Park, Mill History & Branch Ave Bites",
+ "date": "2026-12-08",
+ "metaDescription": "Explore Wanskuck in Providence's North End: a 25-acre park, a historic mill village, and bakeries and eateries along Branch Ave and Charles St.",
+ "area": "Wanskuck, Providence, RI",
+ "excerpt": "Wanskuck pairs a quiet 25-acre park and a National Register mill village with everyday bakeries and eateries along Branch Avenue and Charles Street.",
+ "intro": "Wanskuck sits in Providence's North End, where leafy side streets meet a busy run of corner bakeries and family eateries. Here is a quick look at what's around 22 Longmont Street.",
+ "listing": {
+  "id": "217af589-57dd-4b2d-927b-c5c619613e92",
+  "address": "22 Longmont St, Unit 2, Providence, RI 02908",
+  "url": "https://smithoakre.appfolio.com/listings/detail/217af589-57dd-4b2d-927b-c5c619613e92"
+ },
+ "images": [
+  {
+   "src": "https://images.cdn.appfolio.com/smithoakre/images/dfb5dd8c-fa2e-4f58-87c6-3e5d2772d1fa/medium.jpeg",
+   "alt": "Interior of the 3-bedroom, 2-bath apartment at 22 Longmont Street in Providence",
+   "credit": "Photo: SOHO Management",
+   "creditUrl": "https://smithoakre.appfolio.com/listings/detail/217af589-57dd-4b2d-927b-c5c619613e92",
+   "caption": "Inside 22 Longmont St, Unit 2"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Providence%2C_Rhode_Island_%282745403987%29.jpg/1280px-Providence%2C_Rhode_Island_%282745403987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "View of the Providence, Rhode Island skyline",
+   "credit": "Photo: yeowatzup / Wikimedia Commons, CC BY 2.0",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Providence,_Rhode_Island_(2745403987).jpg",
+   "caption": "Providence, the city around Wanskuck",
+   "afterSection": 1
+  }
+ ],
+ "map": {
+  "lat": 41.84506,
+  "lon": -71.42345,
+  "label": "Longmont Street, Wanskuck, Providence",
+  "zoom": 15
+ },
+ "sections": [
+  {
+   "heading": "Everyday walkability",
+   "html": "<p>Walk Score rates a Longmont Street address <strong>70, \"Very Walkable\"</strong>, with a Transit Score of 45 and a Bike Score of 53. RIPTA's Route 55 stops about a tenth of a mile away on Admiral Street, per <a href=\"https://www.walkscore.com/score/23-longmont-st-providence-ri-02908\" target=\"_blank\" rel=\"noopener\">Walk Score</a>.</p><p>Walk Score also lists Hopkins Park and the Pekin Street Historic District nearby, and the Wanskuck Library is within easy reach. Commute-minded renters can note that Providence Station rail service is about 1.2 miles away.</p>"
+  },
+  {
+   "heading": "Eat and browse on Branch Ave",
+   "html": "<p>The North End Neighborhood Association's <a href=\"https://www.nenapvd.org/local-business\" target=\"_blank\" rel=\"noopener\">local business list</a> is a handy map of the area. Start with a pastry at <strong>Borrelli's Bakery</strong> on Charles Street, or try Colombian baked goods at <strong>Las Quesudas Factory</strong> on Branch Avenue. For a sit-down meal, <strong>Mr Greeks</strong> serves pizza and Greek dishes on Branch Avenue.</p><p>Craving something sweet? <strong>Hope Creamery</strong> serves ice cream on Branch Avenue. Among the other neighborhood spots on the association's list are <strong>Chelo's</strong> on Silver Spring Street and <strong>Tomato City Pizza</strong> on Douglas Avenue, so there is plenty to rotate through on a busy week.</p>"
+  },
+  {
+   "heading": "Things to do outdoors",
+   "html": "<p><strong>Wanskuck Park</strong> covers 25 acres and includes about a mile of easy walking trails, a half-mile loop from the Woodward Road gates, and open lawn. It opened to the public in 1948 as Metcalf Park, a gift of the Metcalf family's former estate. For something indoors, <strong>The Bubbler VR Gaming</strong> is on Charles Street, and <strong>Providence Bicycle</strong> is on Branch Avenue.</p><p>Across Woodward Road from the park gates stands Roger Williams Chapel, which the Metcalf family helped fund in 1866. Book lovers can also visit the <a href=\"https://clpvd.org/clpvd_library/wanskuck-library/\" target=\"_blank\" rel=\"noopener\">Wanskuck Library</a> on Veazie Street, and a community garden run by the Southside Community Land Trust sits on Charles Street.</p>"
+  },
+  {
+   "heading": "A mill village with history",
+   "html": "<p>The Wanskuck Company was formed in 1862 and built a woolen mill village here. Its streets, mill houses and 1884 Wanskuck Hall make up the <strong>Wanskuck Historic District</strong>, listed on the National Register of Historic Places in 1983. Details from <a href=\"https://en.wikipedia.org/wiki/Wanskuck_Historic_District\" target=\"_blank\" rel=\"noopener\">Wikipedia</a> and <a href=\"https://en.wikipedia.org/wiki/Wanskuck_Park\" target=\"_blank\" rel=\"noopener\">its park entry</a>.</p><p>Walk the district's Branch Street, Veazie Street and Woodward Road and you'll pass rows of mill-worker housing and two late-1800s mill complexes along the West River. It's an easy self-guided stroll with real history on every block.</p>"
+  }
+ ],
+ "businesses": [
+  {
+   "name": "Borrelli's Bakery",
+   "url": "https://www.borrellisbakerypvd.com/",
+   "note": "bakery, 805 Charles St"
+  },
+  {
+   "name": "Las Quesudas Factory",
+   "url": "https://www.lasquesudas.com/",
+   "note": "Colombian bakery, 348 Branch Ave"
+  },
+  {
+   "name": "Mr Greeks",
+   "url": "https://www.mrgreeks.com/",
+   "note": "pizza and Greek food, 320 Branch Ave"
+  },
+  {
+   "name": "The Bubbler VR Gaming",
+   "url": "https://thebubblervr.com/",
+   "note": "virtual reality gaming, 568 Charles St"
+  },
+  {
+   "name": "Providence Bicycle",
+   "url": "https://www.providencebicycle.com/",
+   "note": "bike shop, 725 Branch Ave"
+  },
+  {
+   "name": "Wanskuck Park",
+   "url": "https://en.wikipedia.org/wiki/Wanskuck_Park",
+   "note": "25-acre city park, Woodward Rd"
+  },
+  {
+   "name": "Hope Creamery",
+   "url": "https://www.nenapvd.org/local-business",
+   "note": "ice cream, 569 Branch Ave"
+  },
+  {
+   "name": "Wanskuck Library",
+   "url": "https://clpvd.org/clpvd_library/wanskuck-library/",
+   "note": "public library, 233 Veazie St"
+  }
+ ]
+}
