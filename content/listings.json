@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T09:11:55.515Z",
- "count": 17,
+ "updated": "2026-12-14T07:48:48.858Z",
+ "count": 16,
  "listings": [
   {
    "id": "df054953-daf7-48a5-9c1f-a38b172ecb47",
@@ -201,24 +201,6 @@
    "commercial": false
   },
   {
-   "id": "5fc633d6-f42f-4015-bfd9-654d5ca670b5",
-   "url": "https://smithoakre.appfolio.com/listings/detail/5fc633d6-f42f-4015-bfd9-654d5ca670b5",
-   "title": "Beautiful 2 Bed/ 1 Bath Apartment in Cranston",
-   "address": "144 Magnolia St",
-   "city": "Cranston",
-   "state": "RI",
-   "zip": "02910",
-   "rent": 2200,
-   "beds": 2,
-   "baths": 1,
-   "sqft": null,
-   "available": "Now",
-   "description": "Welcome home to this bright and spacious first-floor 2-bedroom, 1-bathroom apartment featuring a private entrance, private driveway, and your own backyard space. The inviting double-parlor layout offers flexible living and dining space with plenty of natural light throughout. Enjoy an updated kitchen and bathroom, convenient basement storage, and laundry hookups for added ease. With a great com...",
-   "image": "https://images.cdn.appfolio.com/smithoakre/images/4a52b251-0f3b-4492-8829-c63f1620c594/medium.png",
-   "order": 22,
-   "commercial": false
-  },
-  {
    "id": "499e77b5-c44d-48c6-bcd7-95fad8973f7a",
    "url": "https://smithoakre.appfolio.com/listings/detail/499e77b5-c44d-48c6-bcd7-95fad8973f7a",
    "title": "BRAND NEW 2 Bed/ 1.5 Bath in Cranston",
@@ -233,7 +215,7 @@
    "available": "1/1/27",
    "description": "Be the first to enjoy this completely renovated 2-bedroom, 1-bathroom apartment, thoughtfully updated from the ground up with modern comfort and style in mind. Featuring a spacious living area, generous walk-in closets, and a convenient half bath off the primary bedroom, this apartment offers plenty of room to live, relax, and entertain. With new finishes and a fresh, modern feel throughout, th...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/ca32c450-7e22-4920-b4eb-8d1ecec10b04/medium.jpg",
-   "order": 24,
+   "order": 22,
    "commercial": false
   },
   {
@@ -251,7 +233,7 @@
    "available": "Now",
    "description": "Live in the heart of Downtown Providence in this top-floor loft. The bright, open space features soaring ceilings, original exposed beams and brick, inlaid hardwood floors, and a gas fireplace. The building offers a secure entry door and secure mail area. The eat-in kitchen includes stainless steel appliances, a center island, and high ceilings. A private deck provides space for morning coff...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/346c20a0-56f9-4f5e-993b-a4a27373be9a/medium.png",
-   "order": 26,
+   "order": 24,
    "commercial": false
   },
   {
@@ -269,7 +251,7 @@
    "available": "Now",
    "description": "Spacious 3-bedroom, 1-bath 3rd-floor apartment on Pembroke Ave available in a convenient Providence location. This bright third floor unit offers a kitchen with a dishwasher, stove, microwave, and fridge. There is a great sized living room, three large bedrooms, and a full bathroom. Enjoy the convenience of a washer and dryer in the basement! Water, sewer, and 1 off street parking spot is incl...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/119bf333-19ff-4be5-bc42-f908fb87697b/medium.jpeg",
-   "order": 28,
+   "order": 26,
    "commercial": false
   },
   {
@@ -287,7 +269,7 @@
    "available": "Now",
    "description": "Spacious 3-bedroom, 1-bath 2nd floor apartment on Pembroke Ave available just steps from Providence College perfect for students looking for a convenient off-campus setup! This well-located unit offers easy access to campus, nearby shops, restaurants, and public transit, making daily living simple and comfortable. Great opportunity to secure a clean, practical space in a prime neighborhood.",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/9d6279a0-7bbd-4740-bcad-74212299236f/medium.png",
-   "order": 30,
+   "order": 28,
    "commercial": false
   },
   {
@@ -305,7 +287,7 @@
    "available": "Now",
    "description": "Professional office space available for lease in the heart of Downtown Needham. Located at 10 Oak Street, Unit 4, this approximately 110± sq. ft. private office is perfectly suited for attorneys, therapists, accountants, insurance professionals, financial advisors, consultants, remote professionals, and other small businesses seeking a professional workspace. Enjoy a highly desirable location j...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/cd73c997-ad04-4522-9a67-19adeaeb44c0/medium.jpeg",
-   "order": 32,
+   "order": 30,
    "commercial": true
   }
  ]
