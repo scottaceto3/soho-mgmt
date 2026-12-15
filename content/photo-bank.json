@@ -327,6 +327,88 @@
    "radiusM": 10000
   }
  ],
+ "north-providence-ri": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Heaton_and_Cowing_Mill_Providence_RI.jpg/1280px-Heaton_and_Cowing_Mill_Providence_RI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Heaton and Cowing Mill is a historic industrial facility at 1115 Douglas Avenue in Providence, Rhode Island",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Heaton_and_Cowing_Mill_Providence_RI.jpg",
+   "title": "File:Heaton and Cowing Mill Providence RI.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Phillips_Memorial_Library_Providence_College.jpg/1280px-Phillips_Memorial_Library_Providence_College.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Phillips Memorial Library. Providence College, Providence Rhode Island. Designed by Kenneth DeMay of Sasaki, Dawson, DeMay Associates, 1969.",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Phillips_Memorial_Library_Providence_College.jpg",
+   "title": "File:Phillips Memorial Library Providence College.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Slavin_Center%2C_Providence_College.jpg/1280px-Slavin_Center%2C_Providence_College.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Slavin Center, Providence College, Providence Rhode Island.",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Slavin_Center,_Providence_College.jpg",
+   "title": "File:Slavin Center, Providence College.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Civil_War_memorial_in_North_Providence_foundry_mark.jpg/1280px-Civil_War_memorial_in_North_Providence_foundry_mark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Soldiers and Sailors Monument by Theodora Alice Ruggles Kitson. Stands on a traffic circle at Fruit Hill and Olney Avenues, North Providence",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Civil_War_memorial_in_North_Providence_foundry_mark.jpg",
+   "title": "File:Civil War memorial in North Providence foundry mark.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Civil_War_memorial_in_North_Providence%2C_Rhode_Island_detail.jpg/1280px-Civil_War_memorial_in_North_Providence%2C_Rhode_Island_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Soldiers and Sailors Monument by Theodora Alice Ruggles Kitson. Stands on a traffic circle at Fruit Hill and Olney Avenues, North Providence",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Civil_War_memorial_in_North_Providence,_Rhode_Island_detail.jpg",
+   "title": "File:Civil War memorial in North Providence, Rhode Island detail.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Civil_War_statue_on_traffic_circle_in_North_Providence%2C_RI.jpg/1280px-Civil_War_statue_on_traffic_circle_in_North_Providence%2C_RI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Soldiers and Sailors Monument by Theodora Alice Ruggles Kitson. Stands on a traffic circle at Fruit Hill and Olney Avenues, North Providence",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Civil_War_statue_on_traffic_circle_in_North_Providence,_RI.jpg",
+   "title": "File:Civil War statue on traffic circle in North Providence, RI.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rhode_Island_College_Murray_Center.jpg/1280px-Rhode_Island_College_Murray_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Rhode Island College, Providence RI",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Rhode_Island_College_Murray_Center.jpg",
+   "title": "File:Rhode Island College Murray Center.jpg",
+   "radiusM": 2500
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rhode_Island_College_William_C._Gaige_Hall.jpg/1280px-Rhode_Island_College_William_C._Gaige_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Gaige Hall, Rhode Island College, Providence RI",
+   "author": "Kenneth C. Zirkel",
+   "license": "CC BY-SA 4.0",
+   "credit": "Photo: Kenneth C. Zirkel / Wikimedia Commons (CC BY-SA 4.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Rhode_Island_College_William_C._Gaige_Hall.jpg",
+   "title": "File:Rhode Island College William C. Gaige Hall.jpg",
+   "radiusM": 2500
+  }
+ ],
  "providence-ri": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Providence%2C_Rhode_Island_%282745403987%29.jpg/1280px-Providence%2C_Rhode_Island_%282745403987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",

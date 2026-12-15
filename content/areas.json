@@ -31,6 +31,14 @@
   "lon": -71.8138,
   "walkScoreUrl": "https://www.walkscore.com/RI/Fall_River"
  },
+ "north-providence-ri": {
+  "name": "North Providence, RI",
+  "city": "North Providence",
+  "state": "RI",
+  "lat": 41.8501,
+  "lon": -71.4662,
+  "walkScoreUrl": "https://www.walkscore.com/RI/North_Providence"
+ },
  "providence-ri": {
   "name": "Providence, RI",
   "city": "Providence",
