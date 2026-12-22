@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-22T00:28:39.814Z",
- "count": 19,
+ "updated": "2026-12-22T23:00:09.236Z",
+ "count": 20,
  "listings": [
+  {
+   "id": "1d8f60d9-ed1a-4624-a64a-2b8c6e71ea04",
+   "url": "https://smithoakre.appfolio.com/listings/detail/1d8f60d9-ed1a-4624-a64a-2b8c6e71ea04",
+   "title": "Beautifully Renovated 2 Bed/ 1.5 Bath Apartment",
+   "address": "383-435 Oaklawn Ave - 433 Oaklawn Ave Unit 312 (R)",
+   "city": "Cranston",
+   "state": "RI",
+   "zip": "02920",
+   "rent": 2400,
+   "beds": 2,
+   "baths": 1.5,
+   "sqft": null,
+   "available": "1/1/27",
+   "description": "Be the first to enjoy this completely renovated top floor 2 bed/1.5 bath apartment, thoughtfully updated from the ground up with modern comfort and style in mind. Featuring a spacious living area, generous walk-in closets, and a half bath in the master bedroom this apartment offers plenty of room to live, relax, and entertain. With new finishes and a fresh, modern feel throughout, this beautifu...",
+   "image": "https://images.cdn.appfolio.com/smithoakre/images/1405fc1a-28c6-48d1-a4a9-e362b67cd092/medium.jpg",
+   "order": 0,
+   "commercial": false
+  },
+  {
+   "id": "f106d996-ed28-4bc6-8b5d-fa2904141f08",
+   "url": "https://smithoakre.appfolio.com/listings/detail/f106d996-ed28-4bc6-8b5d-fa2904141f08",
+   "title": "Newly Renovated 1 Bed/ 1 Bath",
+   "address": "383-435 Oaklawn Ave - 433 Oaklawn Ave Unit 311 (R)",
+   "city": "Cranston",
+   "state": "RI",
+   "zip": "02920",
+   "rent": 2000,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "available": "1/1/27",
+   "description": "Be the first to enjoy this completely renovated top floor 1 bed/1 bath apartment, thoughtfully updated from the ground up with modern comfort and style in mind. Featuring a spacious living area, generous walk-in closets, this apartment offers plenty of room to live, relax, and entertain. With new finishes and a fresh, modern feel throughout, this beautifully renovated unit is move-in ready and ...",
+   "image": "https://images.cdn.appfolio.com/smithoakre/images/f51dd369-a6ca-439d-839e-f6cb9b2e8628/medium.jpg",
+   "order": 2,
+   "commercial": false
+  },
   {
    "id": "b0696215-1bcb-45c6-805e-e4424749cda5",
    "url": "https://smithoakre.appfolio.com/listings/detail/b0696215-1bcb-45c6-805e-e4424749cda5",
@@ -17,7 +53,7 @@
    "available": "6/1/27",
    "description": "(Available 6/1/2027): Completely renovated gorgeous unit with central air, central heat are just few of the features of this unit. Located walking distance to Providence College, this high end unit has all the amenities one could look for in a rental. Double parlor living room, gleaming hardwoods, and vanity sinks are just a few of the added details that make this unique property stand out. Stu...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/6e62a5b3-3817-4a51-b4e4-1606ef03d024/medium.jpg",
-   "order": 0,
+   "order": 4,
    "commercial": false
   },
   {
@@ -35,7 +71,7 @@
    "available": "6/1/27",
    "description": "(Available 6/1/2027): Completely renovated gorgeous two floor townhouse style unit. Central air, central heat are just few of the features of this unit. Located walking distance to Providence College, this high end unit has all the amenities one could look for in a rental. Double parlor living room, gleaming hardwoods, and double vanity sinks are just a few of the added details that make thi...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/05ff9349-7f43-4337-9e7f-8c149c16d08e/medium.jpg",
-   "order": 2,
+   "order": 6,
    "commercial": false
   },
   {
@@ -53,7 +89,7 @@
    "available": "1/1/27",
    "description": "This spacious third-floor apartment features two oversized bedrooms, two full bathrooms, and an oversized living area with plenty of room to relax and entertain. The primary bedroom has its own full bathroom, and ample closet space throughout makes it easy to stay organized. The kitchen features stainless steel appliances, and select updates throughout give the apartment a refreshed feel. En...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/0a436ef3-c879-46a0-a6f0-acb72e56f40a/medium.jpeg",
-   "order": 4,
+   "order": 8,
    "commercial": false
   },
   {
@@ -71,13 +107,13 @@
    "available": "2/1/27",
    "description": "Explore this single-family-style home in the Fruit Hill area of North Providence, RI, featuring five bedrooms and two bathrooms. The home includes a washer and dryer, off-street parking, and a kitchen equipped with a stove, cooktop, microwave, refrigerator, and dishwasher. Water and sewer are included.",
    "image": "https://images.cdn.appfolio.com/riiserealtygroup/images/81131d18-7710-4f4f-975a-4b5e79a6378f/medium.jpg",
-   "order": 6,
+   "order": 10,
    "commercial": false
   },
   {
    "id": "df054953-daf7-48a5-9c1f-a38b172ecb47",
    "url": "https://smithoakre.appfolio.com/listings/detail/df054953-daf7-48a5-9c1f-a38b172ecb47",
-   "title": "Newly Renovated 2 Bedroom in the Heart of Cranston",
+   "title": "Beautiful 2 Bed/1.5 Bath in the Heart of Cranston",
    "address": "383-435 Oaklawn Ave - 433 Oaklawn Ave Unit 104",
    "city": "Cranston",
    "state": "RI",
@@ -86,10 +122,10 @@
    "beds": 2,
    "baths": 1.5,
    "sqft": null,
-   "available": "Now",
+   "available": "1/1/27",
    "description": "Completely renovated 2 bed, 1.5 bath apartment! Our extra spacious apartments include ceramic tile floors in the bath and kitchen area, as well as carpet or classic wood style flooring in living room and bedrooms. The modern kitchens include range, refrigerators, dishwashers and disposals. We are only minutes from downtown Providence, close to retail stores, recreation areas and restaurants. De...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/514c6280-3252-4a12-b9e5-735539064770/medium.jpg",
-   "order": 8,
+   "order": 12,
    "commercial": false
   },
   {
@@ -107,7 +143,7 @@
    "available": "1/1/27",
    "description": "Discover this beautifully updated 3-bedroom, 2-bath home in the heart of Providence, RI. Featuring a spacious master suite with its own private bath, this home offers comfort and convenience. Newly updated with modern granite countertops, brand-new appliances, and stylish finishes throughout. Shared laundry is available in the basement. Perfect for entertaining or relaxing, this move-in-ready h...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/dfb5dd8c-fa2e-4f58-87c6-3e5d2772d1fa/medium.jpeg",
-   "order": 10,
+   "order": 14,
    "commercial": false
   },
   {
@@ -122,10 +158,10 @@
    "beds": 1,
    "baths": 1,
    "sqft": null,
-   "available": "Now",
+   "available": "1/1/27",
    "description": "Just updated unit available at Dean Estates in beautiful Oaklawn near Garden City! Enjoy spacious living with ceramic tile in the kitchen and bath, wood-style flooring throughout, and a modern kitchen with range, refrigerator, dishwasher, and disposal. Water, Sewer, and Heat Included! Washer and dryer units are shared and available in the building. The property features lush landscaping and nea...",
-   "image": "https://images.cdn.appfolio.com/smithoakre/images/efc873e7-e2aa-4ea2-becf-1365a8175e7f/medium.jpg",
-   "order": 12,
+   "image": "https://images.cdn.appfolio.com/smithoakre/images/08682971-e306-480e-8218-5cfe97a11949/medium.jpeg",
+   "order": 16,
    "commercial": false
   },
   {
@@ -141,9 +177,9 @@
    "baths": 1.5,
    "sqft": null,
    "available": "1/1/27",
-   "description": "Currently under renovation, estimated to be complete 1/1/2027. Be the first to enjoy this completely renovated 2-bedroom, 1.5 bathroom apartment, thoughtfully updated from the ground up with modern comfort and style in mind. Featuring a spacious living area, generous walk-in closets, and a convenient half bath off the primary bedroom, this apartment offers plenty of room to live, relax, and ent...",
+   "description": "Be the first to enjoy this completely renovated 2-bedroom, 1.5 bathroom apartment, thoughtfully updated from the ground up with modern comfort and style in mind. Featuring a spacious living area, generous walk-in closets, and a convenient half bath off the primary bedroom, this apartment offers plenty of room to live, relax, and entertain. With new finishes and a fresh, modern feel throughout, ...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/3a246abe-c666-4305-9897-2027e3dc31cd/medium.jpeg",
-   "order": 14,
+   "order": 18,
    "commercial": false
   },
   {
@@ -161,25 +197,7 @@
    "available": "Now",
    "description": "Spacious 1 bed/ 1 bath available at Dean Estates in beautiful Oaklawn near Garden City! Enjoy spacious living with ceramic tile in the kitchen and bath, wood-style flooring throughout, and a modern kitchen with range, refrigerator, dishwasher, and disposal. Water, Sewer, and Heat Included! This apartment also features a large sliding door which allows you to walk right out into the back of the ...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/d6c03b14-202a-47ba-b632-2f96af722856/medium.png",
-   "order": 16,
-   "commercial": false
-  },
-  {
-   "id": "46383601-cbab-4c23-8fc2-a95886c5e3ed",
-   "url": "https://smithoakre.appfolio.com/listings/detail/46383601-cbab-4c23-8fc2-a95886c5e3ed",
-   "title": "Spacious 2 Bed/1.5 Bath in Cranston!",
-   "address": "383-435 Oaklawn Ave - 433 Oaklawn Ave Unit 102 (R)",
-   "city": "Cranston",
-   "state": "RI",
-   "zip": "02920",
-   "rent": 2000,
-   "beds": 2,
-   "baths": 1.5,
-   "sqft": null,
-   "available": "Now",
-   "description": "Check out this spacious 2 bed, 1.5 bath apartment minutes from Garden City! Our extra spacious apartments include ceramic tile floors in the bath and kitchen area, as well as classic wood style flooring in living room and bedrooms. The master bedroom has a private half bath. The modern kitchens include range, refrigerators, and dishwashers. Enjoy a convenient laundry room in the building and pl...",
-   "image": "https://images.cdn.appfolio.com/smithoakre/images/7021825a-412a-4927-aca3-d3274d3456e5/medium.jpeg",
-   "order": 18,
+   "order": 20,
    "commercial": false
   },
   {
@@ -197,7 +215,7 @@
    "available": "Now",
    "description": "Discover this cozy & renovated 1-bedroom, 1-bath apartment in the heart of Providence! Conveniently located just minutes from Providence College and Federal Hill, this modern apartment offers the perfect blend of style and convenience. Enjoy a stunning kitchen featuring stainless steel appliances, granite countertops, and contemporary finishes throughout. Efficient mini-split heating and air co...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/10ffbf71-22d3-444f-a0fc-00feacb892f3/medium.jpeg",
-   "order": 20,
+   "order": 22,
    "commercial": false
   },
   {
@@ -208,14 +226,14 @@
    "city": "Cranston",
    "state": "RI",
    "zip": "02920",
-   "rent": 2100,
+   "rent": 2000,
    "beds": 1,
    "baths": 1,
    "sqft": null,
-   "available": "1/1/27",
-   "description": "Be the first to enjoy this completely renovated 2-bedroom, 1-bathroom apartment, thoughtfully updated from the ground up with modern comfort and style in mind. Featuring a spacious living area, generous walk-in closets, and a convenient half bath off the primary bedroom, this apartment offers plenty of room to live, relax, and entertain. With new finishes and a fresh, modern feel throughout, th...",
+   "available": "2/1/27",
+   "description": "Be the first to enjoy this completely renovated 1-bedroom, 1-bathroom apartment, thoughtfully updated from the ground up with modern comfort and style in mind. Featuring a spacious living area, generous walk-in closets, this apartment offers plenty of room to live, relax, and entertain. With new finishes and a fresh, modern feel throughout, this beautifully renovated unit is move-in ready and o...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/c8f170f4-f01f-43c6-893a-a8814dab2384/medium.jpg",
-   "order": 22,
+   "order": 24,
    "commercial": false
   },
   {
@@ -233,7 +251,7 @@
    "available": "7/1/27",
    "description": "Pristine and move-in ready furnished single-family rental in the desirable Elmhurst neighborhood! This spacious home features hardwood floors throughout, 4 bedrooms plus a bonus room that can be used as a 5th bedroom, 2 full baths, and over 2,300 sq ft of finished living space. The open-concept layout includes a large chef’s kitchen, dining area, and living room, plus a finished basement with w...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/2b396129-97b2-4720-8b31-46bf2bf8e322/medium.jpeg",
-   "order": 24,
+   "order": 26,
    "commercial": false
   },
   {
@@ -251,7 +269,7 @@
    "available": "12/24/26",
    "description": "This luxurious 3-bedroom apartment on the 3rd floor is conveniently located right off of Smith Street, granting easy access to Federal Hill, Providence College, downtown Providence, and more! Residents are provided with modern kitchen appliances including a dishwasher, refrigerator and microwave! Not only this but tenants are provided with an in-unit washer/dryer for extra comfort. Water/ sewer...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/fadbb244-c5d1-4190-891f-b1b30cf343d5/medium.png",
-   "order": 26,
+   "order": 28,
    "commercial": false
   },
   {
@@ -266,10 +284,10 @@
    "beds": 2,
    "baths": 1.5,
    "sqft": null,
-   "available": "1/1/27",
+   "available": "2/1/27",
    "description": "Be the first to enjoy this completely renovated 2-bedroom, 1-bathroom apartment, thoughtfully updated from the ground up with modern comfort and style in mind. Featuring a spacious living area, generous walk-in closets, and a convenient half bath off the primary bedroom, this apartment offers plenty of room to live, relax, and entertain. With new finishes and a fresh, modern feel throughout, th...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/ca32c450-7e22-4920-b4eb-8d1ecec10b04/medium.jpg",
-   "order": 28,
+   "order": 30,
    "commercial": false
   },
   {
@@ -287,7 +305,7 @@
    "available": "Now",
    "description": "Live in the heart of Downtown Providence in this top-floor loft. The bright, open space features soaring ceilings, original exposed beams and brick, inlaid hardwood floors, and a gas fireplace. The building offers a secure entry door and secure mail area. The eat-in kitchen includes stainless steel appliances, a center island, and high ceilings. A private deck provides space for morning coff...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/346c20a0-56f9-4f5e-993b-a4a27373be9a/medium.png",
-   "order": 30,
+   "order": 32,
    "commercial": false
   },
   {
@@ -305,7 +323,7 @@
    "available": "Now",
    "description": "Spacious 3-bedroom, 1-bath 3rd-floor apartment on Pembroke Ave available in a convenient Providence location. This bright third floor unit offers a kitchen with a dishwasher, stove, microwave, and fridge. There is a great sized living room, three large bedrooms, and a full bathroom. Enjoy the convenience of a washer and dryer in the basement! Water, sewer, and 1 off street parking spot is incl...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/a48f6a18-e14c-482b-99e2-63b63c4e1f8f/medium.png",
-   "order": 32,
+   "order": 34,
    "commercial": false
   },
   {
@@ -323,7 +341,7 @@
    "available": "Now",
    "description": "Spacious 3-bedroom, 1-bath 2nd floor apartment on Pembroke Ave available just steps from Providence College perfect for students looking for a convenient off-campus setup! This well-located unit offers easy access to campus, nearby shops, restaurants, and public transit, making daily living simple and comfortable. Great opportunity to secure a clean, practical space in a prime neighborhood.",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/9d6279a0-7bbd-4740-bcad-74212299236f/medium.png",
-   "order": 34,
+   "order": 36,
    "commercial": false
   },
   {
@@ -341,7 +359,7 @@
    "available": "Now",
    "description": "Professional office space available for lease in the heart of Downtown Needham. Located at 10 Oak Street, Unit 4, this approximately 110± sq. ft. private office is perfectly suited for attorneys, therapists, accountants, insurance professionals, financial advisors, consultants, remote professionals, and other small businesses seeking a professional workspace. Enjoy a highly desirable location j...",
    "image": "https://images.cdn.appfolio.com/smithoakre/images/cd73c997-ad04-4522-9a67-19adeaeb44c0/medium.jpeg",
-   "order": 36,
+   "order": 38,
    "commercial": true
   }
  ]
