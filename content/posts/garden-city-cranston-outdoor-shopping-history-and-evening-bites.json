@@ -1,0 +1,90 @@
+{
+ "slug": "garden-city-cranston-outdoor-shopping-history-and-evening-bites",
+ "title": "Garden City, Cranston: Outdoor Shopping, History & Evening Bites",
+ "date": "2026-12-25",
+ "metaDescription": "Explore Garden City in Cranston, RI: a 1958 outdoor shopping village, Kaffeology coffee, Avvio, Legal Sea Foods and holiday strolls near Oaklawn Ave.",
+ "area": "Garden City, Cranston, RI",
+ "excerpt": "Garden City Center is an outdoor village of shops, cafes and restaurants a short trip from Oaklawn Avenue. Here is a quick guide to its story and its best stops.",
+ "intro": "Garden City sits on the Cranston side of Oaklawn Avenue, built around an outdoor shopping village on Midway Road. It is an easy place to grab coffee, dinner or a winter stroll.",
+ "listing": {
+  "id": "f2288375-952b-485f-955a-57fa69677511",
+  "address": "435 Oaklawn Ave, Unit 116, Cranston",
+  "url": "https://smithoakre.appfolio.com/listings/detail/f2288375-952b-485f-955a-57fa69677511"
+ },
+ "images": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Takin_Profile_%2822396375462%29.jpg/1280px-Takin_Profile_%2822396375462%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Profile view of a takin, a stocky hoofed animal, photographed in the Cranston area",
+   "credit": "Photo: Eric Kilby from Somerville, MA, USA / Wikimedia Commons (CC BY-SA 2.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Takin_Profile_(22396375462).jpg",
+   "caption": "Near Cranston: a takin, photographed in the area"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bumpy_Pumpkin_with_Eyelashes_%2822398743745%29.jpg/1280px-Bumpy_Pumpkin_with_Eyelashes_%2822398743745%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "A bumpy carved pumpkin with eyelashes from a seasonal display near Cranston",
+   "credit": "Photo: Eric Kilby from Somerville, MA, USA / Wikimedia Commons (CC BY-SA 2.0)",
+   "creditUrl": "https://commons.wikimedia.org/wiki/File:Bumpy_Pumpkin_with_Eyelashes_(22398743745).jpg",
+   "caption": "Near Cranston: a seasonal pumpkin display photographed in the area",
+   "afterSection": 1
+  }
+ ],
+ "map": {
+  "lat": 41.7796,
+  "lon": -71.4367,
+  "label": "Garden City area, Cranston, RI",
+  "zoom": 15
+ },
+ "sections": [
+  {
+   "heading": "A village built for strolling",
+   "html": "<p>Garden City Center is an open-air layout with landscaped walkways, so errands can double as a walk. <a href=\"https://www.visitrhodeisland.com/things-to-do/trip-ideas-getaways/village-experiences-shops/garden-city-cranston/\" target=\"_blank\" rel=\"noopener\">Visit Rhode Island</a> calls it a one-stop spot for shopping, dining, entertainment and community fun in an outdoor setting. <a href=\"https://www.onlyinyourstate.com/rhode-island/garden-city-center-in-ri/\" target=\"_blank\" rel=\"noopener\">Only In Your State</a> counts more than 60 shops, services and eateries along Midway Road. For neighborhood walkability, see the <a href=\"https://www.walkscore.com/RI/Cranston\" target=\"_blank\" rel=\"noopener\">Cranston Walk Score page</a>.</p><p>The mix runs from clothing and home-goods stores to quick bites, so a single trip can cover a few errands and a meal.</p><p>Between the cafes, restaurants and shops, it is an easy place to spend an afternoon.</p>"
+  },
+  {
+   "heading": "Coffee first",
+   "html": "<p><strong>Kaffeology</strong> is the center's coffee stop, directly across Midway Road from the future restaurant site at number 24. Order a cup, then wander the walkways past the storefronts. It is a handy spot for a morning meeting, a quiet laptop hour or a warm drink before a winter walk.</p>"
+  },
+  {
+   "heading": "Dinner and a drink",
+   "html": "<ul><li><strong>Avvio Ristorante</strong> has served Italian food at the center since 2016, according to <a href=\"https://turnto10.com/news/local/newport-restaurant-group-plans-new-restaurant-at-garden-city-center-october-13-2026\" target=\"_blank\" rel=\"noopener\">NBC 10</a>.</li><li><strong>Legal Sea Foods</strong> has a bar, the Legal C Bar, and a seafood market on site.</li><li><strong>Tavern in the Square</strong> serves creative pub fare for a relaxed evening.</li></ul><p>NBC 10 also reported in October that Newport Restaurant Group plans a new restaurant at 24 Midway Road, where an Applebee's once stood. No name or opening date was announced.</p>"
+  },
+  {
+   "heading": "Local history",
+   "html": "<p>Before it was a shopping destination, the land was once a coal mining site and later a residential neighborhood, <a href=\"https://www.onlyinyourstate.com/rhode-island/garden-city-center-in-ri/\" target=\"_blank\" rel=\"noopener\">Only In Your State</a> reports. The shopping center idea took shape in 1958, during the post-war housing boom. The story is a good reminder of how much a neighborhood can change in a few decades. Today the center hosts seasonal events and gatherings through the year.</p>"
+  },
+  {
+   "heading": "Fun nearby: seasonal events",
+   "html": "<p>The center is known for events beyond shopping. Visit Rhode Island lists free outdoor summer concerts at the gazebo, fall harvest festivals and a December holiday stroll with a tree lighting, and Only In Your State mentions an annual Christmas Festival. The article also notes that Pawtuxet Village is close by, which makes an easy add-on for a weekend afternoon out.</p>"
+  },
+  {
+   "heading": "Home available nearby",
+   "html": "<p>A one-bedroom, one-bath apartment at 435 Oaklawn Ave, Unit 116 is available now. <a href=\"https://smithoakre.appfolio.com/listings/detail/f2288375-952b-485f-955a-57fa69677511\" target=\"_blank\" rel=\"noopener\">See the listing</a> for details and photos.</p>"
+  }
+ ],
+ "businesses": [
+  {
+   "name": "Garden City Center",
+   "url": "https://gardencitycenter.com/",
+   "note": "outdoor shopping village on Midway Road with seasonal events"
+  },
+  {
+   "name": "Kaffeology",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kaffeology+Garden+City+Center+Cranston+RI",
+   "note": "coffee stop at Garden City Center"
+  },
+  {
+   "name": "Avvio Ristorante",
+   "url": "https://www.opentable.com/r/avvio-cranston-cranston",
+   "note": "Italian restaurant at the center since 2016"
+  },
+  {
+   "name": "Legal Sea Foods",
+   "url": "https://www.legalseafoods.com/",
+   "note": "seafood, the Legal C Bar and an on-site market"
+  },
+  {
+   "name": "Tavern in the Square",
+   "url": "https://www.google.com/maps/search/?api=1&query=Tavern+in+the+Square+Garden+City+Cranston+RI",
+   "note": "creative pub fare"
+  }
+ ]
+}
